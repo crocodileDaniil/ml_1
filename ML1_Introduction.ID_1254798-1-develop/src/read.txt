@@ -1,0 +1,6 @@
+### нормальным способом nmslib ставится только на 3.10 python и ниже
+
+git clone https://github.com/nmslib/nmslib.git
+cd nmslib/python_bindings
+pip install -U pybind11
+pip install .
